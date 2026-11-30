@@ -1,0 +1,36 @@
+{
+  "d5691858e4ea522b088ee34137bf79de6f933baf": {
+    "repository": "torvalds/linux",
+    "commit": "7dd4cffdf4c2a496ccf783303a03d687a2127baf",
+    "url": "https://github.com/torvalds/linux/commit/7dd4cffdf4c2a496ccf783303a03d687a2127baf",
+    "patch_id": "d5691858e4ea522b088ee34137bf79de6f933baf"
+  },
+  "0053449ec714a230b6e1383975a06e3609fc8244": {
+    "repository": "u-boot/u-boot",
+    "commit": "f033daf7a6631e389d6500da89b94e24ecb698fe",
+    "url": "https://github.com/u-boot/u-boot/commit/f033daf7a6631e389d6500da89b94e24ecb698fe",
+    "patch_id": "0053449ec714a230b6e1383975a06e3609fc8244",
+    "commit_date": "2026-11-06T16:49:05.000-03:00"
+  },
+  "3f9ca48316e31926566d34c2c801efc2f63af3d9": {
+    "repository": "torvalds/linux",
+    "commit": "b16b5a4fdf7d1f4ec15a53622d9b66081325fbf9",
+    "url": "https://github.com/torvalds/linux/commit/b16b5a4fdf7d1f4ec15a53622d9b66081325fbf9",
+    "patch_id": "3f9ca48316e31926566d34c2c801efc2f63af3d9",
+    "commit_date": "2026-11-05T10:34:34.000-06:00"
+  },
+  "8966c12945ac8b1b9770e7b9dcccc9987e2c8983": {
+    "repository": "torvalds/linux",
+    "commit": "695aa66b8e278af935b98a2dca5b5b9f10a71eb9",
+    "url": "https://github.com/torvalds/linux/commit/695aa66b8e278af935b98a2dca5b5b9f10a71eb9",
+    "patch_id": "8966c12945ac8b1b9770e7b9dcccc9987e2c8983",
+    "commit_date": "2026-11-02T11:11:33.000-06:00"
+  },
+  "b07d29ad70165034e5410809dee4d2bc4c7cc151": {
+    "repository": "torvalds/linux",
+    "commit": "cf3d1097cbdb84650be45ea6cbd05c8898509cc9",
+    "url": "https://github.com/torvalds/linux/commit/cf3d1097cbdb84650be45ea6cbd05c8898509cc9",
+    "patch_id": "b07d29ad70165034e5410809dee4d2bc4c7cc151",
+    "commit_date": "2026-11-02T11:23:18.000-06:00"
+  }
+}
